@@ -19,16 +19,33 @@ With a keyboard: Tab to a piece, move it with the arrow keys, and press Enter to
 
 ## How it is made
 
-Everything is in `index.html`: the styles, the game code and the pictures, which are SVG shapes drawn in code. The only thing loaded from outside is the Baloo 2 font from Google Fonts; without it, the page uses a standard font.
+- `index.html` is the page.
+- `css/style.css` holds the styles.
+- `js/pictures.js` holds the pictures, which are SVG shapes drawn in code.
+- `js/cutter.js` cuts a picture into jigsaw pieces.
+- `js/game.js` runs the game.
+
+The only thing loaded from outside is the Baloo 2 font from Google Fonts; without it, the page uses a standard font.
 
 Best times, finished pictures and settings are saved in the browser on that device. Nothing is sent anywhere.
 
 ### Add a picture
 
-Add an entry to a group in the `CATS` list in `index.html`:
+Add an entry to a group in the `CATS` list in `js/pictures.js`:
 
 ```js
 ['id', 'Name', 'A short sentence to read aloud.', () => /* SVG shapes on a 600 x 450 canvas */]
 ```
 
 The helpers above the list draw the shapes: `E` (ellipse), `P` (filled path), `R` (rectangle), `L` (line) and `eye`.
+
+### Test
+
+`tests/smoke.py` plays the game in a browser and checks that it works:
+
+```
+pip install playwright && playwright install chromium
+python tests/smoke.py
+```
+
+What comes next is in [ROADMAP.md](ROADMAP.md).
