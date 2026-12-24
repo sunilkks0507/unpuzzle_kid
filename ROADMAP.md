@@ -5,11 +5,11 @@ A suggested order, to be changed freely. Build one item at a time, each on its o
 ## Decide first
 
 - [ ] **Web page or phone app?** The game is a web page now. It could also be made installable from the browser, or packaged for app stores. This affects saving, sound and offline play.
-- [ ] **Which ages?** 2 to 3, 4 to 5 and 6 to 8 need different piece counts and rewards.
 
 ## Done
 
-- [x] 20 pictures in 5 groups, with 4, 6, 9 or 12 pieces
+- [x] 150 pictures: 50 each for Easy, Medium and Difficult, grouped by age from 6 to 20
+- [x] 4 to 80 pieces, depending on the difficulty
 - [x] 10-second look, then the picture bursts into pieces
 - [x] Timer, with best times saved
 - [x] Shuffle
@@ -24,8 +24,9 @@ A suggested order, to be changed freely. Build one item at a time, each on its o
 
 ## 2. More to play
 
-- [ ] More pictures: fruits and vegetables, shapes, numbers, festivals, people who help us
-- [ ] Bigger puzzles (16, 20 and 24 pieces) for older children
+- [ ] More pictures: festivals, people who help us, famous places
+- [ ] A new name and look that suit teenagers as well as young children
+- [ ] Search, or groups by subject
 - [ ] Use your own photo, kept only on the device
 
 ## 3. Reasons to come back

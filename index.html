@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Little picture puzzles</title>
-<meta name="claude:search" content="A simple jigsaw game for young children. Pick a drawing of an animal, bird, thing at home, food or vehicle, choose 4, 6, 9 or 12 pieces, look at the whole picture for ten seconds, then watch it burst into pieces and drag them back into place. There is a timer, a shuffle button and a help pop-up that shows the picture; the finished picture says its name aloud. Bright yellow page with chunky cartoon drawings; like a wooden toddler jigsaw or picture-word game.">
+<meta name="claude:search" content="A jigsaw game for ages 6 to 20 with 150 original pictures: 50 easy, 50 medium and 50 difficult, each grouped by age. Pick a picture and 4 to 80 pieces, look at it for ten seconds, watch it burst into pieces, then drag them back into place. It has a timer, shuffle, a help pop-up, and stars for finished pictures. Bright yellow page with cartoon scenes, patterns and maps, like an online jigsaw.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head><body>
 
 <main id="menu">
-<header><h1>Little picture puzzles</h1><div id="sizes" role="group" aria-label="How many pieces"><span>Pieces</span></div></header>
+<header><h1>Little picture puzzles</h1></header>
+<div id="levels" role="group" aria-label="Difficulty"></div>
+<div id="pickers"><div id="ages" role="group" aria-label="Age"></div><div id="sizes" role="group" aria-label="How many pieces"></div></div>
 <div id="lists"></div>
 </main>
 
@@ -21,7 +23,10 @@
 </main>
 <dialog id="hint" aria-labelledby="hint-h"><h2 id="hint-h"></h2><svg id="hint-pic" viewBox="0 0 600 450" aria-hidden="true"></svg><div><button class="go" id="shut">Back to puzzle</button><button id="one">Place one piece for me</button></div></dialog>
 
-<script src="js/pictures.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/pictures-easy.js"></script>
+<script src="js/pictures-medium.js"></script>
+<script src="js/pictures-hard.js"></script>
 <script src="js/cutter.js"></script>
 <script src="js/game.js"></script>
 </body></html>
